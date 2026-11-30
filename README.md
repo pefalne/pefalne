@@ -20,7 +20,7 @@ Comecei no suporte de TI e fui para o desenvolvimento. Hoje trabalho mais com **
 - 🎓 Estudo **Análise e Desenvolvimento de Sistemas** na UNINASSAU Caruaru (conclusão prevista em 2027).
 - ⚖️ Sou estagiário em um escritório de **advocacia previdenciária**. Lá eu desenvolvi o sistema interno de gestão (Node.js + PostgreSQL) e cuido do site, das automações e da análise de casos do INSS.
 - 🚀 Fundei a **[ENTRECHO](https://www.entrecho.com.br)** (antiga CodeAlves), agência que faz sites, sistemas, chatbots com IA e identidade visual.
-- 🧑‍💻 Sou vice-presidente da **Liga Acadêmica de ADS** da UNINASSAU Caruaru.
+- 🧑‍💻 Participo da **Liga Acadêmica de ADS** da UNINASSAU Caruaru.
 - 🛠️ Antes disso, passei pelo suporte N1 e pela infraestrutura (helpdesk, redes, ERP/CRM) e dei aula de tecnologia para mais de 250 alunos.
 - 📸 Trabalho com foto, vídeo e design desde 2018, e isso ajuda quando o assunto é interface.
 
