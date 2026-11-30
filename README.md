@@ -2,7 +2,7 @@
 
 # Pedro Alves · @pefalne
 
-**Desenvolvedor full stack · Gestão de projetos · Estudante de ADS na UNINASSAU Caruaru · Tecnologia + Direito**
+**Desenvolvedor full stack · Gestão de projetos · Estudante de ADS na UNINASSAU Caruaru**
 
 Caruaru, PE
 
@@ -18,7 +18,7 @@ Caruaru, PE
 Comecei no suporte de TI e fui para o desenvolvimento. Hoje sou **desenvolvedor full stack** e cuido da **gestão dos projetos**: entendo o problema, organizo o caminho e entrego a solução no ar, do banco de dados à tela. No fim, eu resolvo problemas.
 
 - 🎓 Estudo **Análise e Desenvolvimento de Sistemas** na UNINASSAU Caruaru (conclusão prevista em 2027).
-- ⚖️ Sou estagiário em um escritório de **advocacia previdenciária**. Lá eu desenvolvi o sistema interno de gestão (Node.js + PostgreSQL) e cuido do site, das automações e da análise de casos do INSS.
+- 💼 Sou estagiário na **Luis Henrique Advogados**. Lá eu desenvolvi o sistema interno de gestão (Node.js + PostgreSQL) e cuido do site, das automações e da organização das tarefas da equipe.
 - 🚀 Fundei a **[ENTRECHO](https://www.entrecho.com.br)** (antiga CodeAlves), agência que faz sites, sistemas, chatbots com IA e identidade visual.
 - 🧑‍💻 Participo da **Liga Acadêmica de ADS** da UNINASSAU Caruaru.
 - 🛠️ Antes disso, passei pelo suporte N1 e pela infraestrutura (helpdesk, redes, ERP/CRM) e dei aula de tecnologia para mais de 250 alunos.
@@ -84,7 +84,7 @@ Levantamento de requisitos · Scrum e Kanban · planejamento e prazos · documen
 | [**Trilha+**](https://github.com/pefalne/trilha-mais) | Plataforma de estudos com trilhas, simulados e assistente com IA. Fiz o back-end e o banco: 14 tabelas e 93 testes automatizados. | Java 21, Spring Boot, PostgreSQL (Neon), Render, Vercel |
 | [**Receita Fácil**](https://github.com/pefalne/receita-facil) | App mobile para descobrir e salvar receitas. | React Native, API, banco relacional |
 | [**Cuida Pet**](https://github.com/pefalne/cuida-pet) | App mobile e site para cuidados com pets, com protótipo no Figma. | React Native, Figma |
-| **Sistema jurídico interno** | Gestão de um escritório de advocacia previdenciária: contratos assinados no tablet, agenda, intimações e mais de 900 processos importados. Mais de 390 testes. (Código privado.) | Node.js, PostgreSQL |
+| **Sistema de gestão interno** | Feito para a Luis Henrique Advogados: contratos assinados no tablet, agenda, intimações e mais de 900 processos importados. Mais de 390 testes. (Código privado.) | Node.js, PostgreSQL |
 | **Chatbots com IA** | Robôs de atendimento e prospecção no WhatsApp, com IA e planilhas de leads. | Node.js, Baileys, Groq/OpenAI, Supabase, Docker |
 | **Torre Amaldiçoada** | Jogo feito pela equipe Último Portal na Caruaru Game Jam 2026. | Game jam |
 
