@@ -48,6 +48,18 @@ Comecei no suporte de TI e fui para o desenvolvimento. Hoje trabalho mais com **
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
+**IA generativa e LLMs**
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white" alt="Codex" />
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="Copilot" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white" alt="Groq" />
+</p>
+
+Uso IA no dia a dia de desenvolvimento: agentes de código (Claude Code e Codex), skills e subagentes próprios, integração de LLMs por API (OpenAI, Groq, Gemini), engenharia de prompt e chatbots com IA. Também estudo ética e regulação de IA.
+
 **Infra e ferramentas**
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
@@ -82,7 +94,7 @@ Comecei no suporte de TI e fui para o desenvolvimento. Hoje trabalho mais com **
 
 ## Sobre este repositório
 
-Além deste README, aqui fica o código do meu [portfólio](https://pefalne.vercel.app), feito com HTML, CSS e JavaScript puros, GSAP com ScrollTrigger nas animações e PDF.js com carregamento sob demanda para mostrar mais de 40 certificados sem pesar a página.
+Além deste README, aqui fica o código do meu [portfólio](https://pefalne.vercel.app): HTML e CSS puros, sem JavaScript próprio, com cabeçalhos de segurança e modo escuro.
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=pefalne&label=visitas&color=3B82F6&style=flat-square" alt="Visitas" />
