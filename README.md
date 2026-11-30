@@ -1,85 +1,89 @@
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=pefalne&label=PROFILE+VIEWS&color=3B82F6&style=flat-square" alt="Profile Views" />
+
+# Pedro Alves · @pefalne
+
+**Desenvolvedor back-end e banco de dados · Estudante de ADS na UNINASSAU Caruaru · Tecnologia + Direito**
+
+Caruaru, PE
+
+<a href="https://pefalne.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfólio-3B82F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/pefalne/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.entrecho.com.br" target="_blank"><img src="https://img.shields.io/badge/ENTRECHO-111111?style=for-the-badge&logoColor=white" alt="ENTRECHO" /></a>
+<a href="https://instagram.com/pefalne" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+
 </div>
 
-<h1 align="center">Olá, eu sou o Pedro Alves (@pefalne) 👋</h1>
+## Sobre mim
 
-<h3 align="center">Estudante de ADS | Desenvolvedor Full-Stack | UI/UX Designer | Audiovisual</h3>
+Comecei no suporte de TI e fui para o desenvolvimento. Hoje trabalho mais com **back-end e banco de dados**.
+
+- 🎓 Estudo **Análise e Desenvolvimento de Sistemas** na UNINASSAU Caruaru (conclusão prevista em 2027).
+- ⚖️ Sou estagiário em um escritório de **advocacia previdenciária**. Lá eu desenvolvi o sistema interno de gestão (Node.js + PostgreSQL) e cuido do site, das automações e da análise de casos do INSS.
+- 🚀 Fundei a **[ENTRECHO](https://www.entrecho.com.br)** (antiga CodeAlves), agência que faz sites, sistemas, chatbots com IA e identidade visual.
+- 🧑‍💻 Sou vice-presidente da **Liga Acadêmica de ADS** da UNINASSAU Caruaru.
+- 🛠️ Antes disso, passei pelo suporte N1 e pela infraestrutura (helpdesk, redes, ERP/CRM) e dei aula de tecnologia para mais de 250 alunos.
+- 📸 Trabalho com foto, vídeo e design desde 2018, e isso ajuda quando o assunto é interface.
+
+## Tecnologias
+
+**Back-end e dados**
+<p>
+  <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+</p>
+
+**Front-end e mobile**
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+</p>
+
+**Infra e ferramentas**
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+</p>
+
+## Projetos em destaque
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [**Trilha+**](https://github.com/pefalne/trilha-mais) | Plataforma de estudos com trilhas, simulados e assistente com IA. Fiz o back-end e o banco: 14 tabelas e 93 testes automatizados. | Java 21, Spring Boot, PostgreSQL (Neon), Render, Vercel |
+| [**Receita Fácil**](https://github.com/pefalne/receita-facil) | App mobile para descobrir e salvar receitas. | React Native, API, banco relacional |
+| [**Cuida Pet**](https://github.com/pefalne/cuida-pet) | App mobile e site para cuidados com pets, com protótipo no Figma. | React Native, Figma |
+| **Sistema jurídico interno** | Gestão de um escritório de advocacia previdenciária: contratos assinados no tablet, agenda, intimações e mais de 900 processos importados. Mais de 390 testes. (Código privado.) | Node.js, PostgreSQL |
+| **Chatbots com IA** | Robôs de atendimento e prospecção no WhatsApp, com IA e planilhas de leads. | Node.js, Baileys, Groq/OpenAI, Supabase, Docker |
+| **Torre Amaldiçoada** | Jogo feito pela equipe Último Portal na Caruaru Game Jam 2026. | Game jam |
+
+## Estatísticas
 
 <p align="center">
-  Sou um desenvolvedor multidisciplinar de Caruaru - PE. Unindo minha bagagem em design visual, fotografia e audiovisual com a engenharia de software, crio soluções digitais que não apenas funcionam, mas proporcionam experiências incríveis aos usuários. Atualmente, estudo <b>Análise e Desenvolvimento de Sistemas (ADS)</b> e atuo como freelancer através da <b>CodeAlves</b>.
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pefalne&show_icons=true&theme=dracula&hide_border=true&count_private=true" alt="Estatísticas" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pefalne&layout=compact&theme=dracula&hide_border=true&langs_count=6" alt="Linguagens" />
 </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=pefalne&theme=dracula&hide_border=true" alt="Sequência de commits" />
+</p>
+
+## Sobre este repositório
+
+Além deste README, aqui fica o código do meu [portfólio](https://pefalne.vercel.app), feito com HTML, CSS e JavaScript puros, GSAP com ScrollTrigger nas animações e PDF.js com carregamento sob demanda para mostrar mais de 40 certificados sem pesar a página.
 
 <div align="center">
-  <a href="https://www.codealves.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/Acesse_meu_Portfólio-3B82F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
-  </a>
-  <a href="https://www.linkedin.com/in/pefalne/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=pefalne&label=visitas&color=3B82F6&style=flat-square" alt="Visitas" />
 </div>
-
-<br>
-
-## 🛠️ Tecnologias e Ferramentas
-
-Tenho trabalhado e estudado ativamente as seguintes tecnologias:
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
-</p>
-
-## 📊 Minhas Estatísticas
-
-<p align="center">
-  <a href="https://github.com/pefalne">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pefalne&layout=compact&theme=dracula&hide_border=true&langs_count=6" alt="Top Langs" />
-  </a>
-  <a href="https://github.com/pefalne">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=pefalne&show_icons=true&theme=dracula&hide_border=true&count_private=true" alt="Stats" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/pefalne">
-    <img align="center" src="https://github-profile-trophy.vercel.app/?username=pefalne&theme=dracula&no-frame=true&no-bg=true&margin-w=4" alt="Trophies" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/pefalne">
-    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pefalne&theme=dracula&hide_border=true" alt="Streak" />
-  </a>
-</p>
-
-## 📄 Sobre Este Repositório (Meu Portfólio)
-
-Este repositório serve um duplo propósito: é o "Profile Readme" da minha conta no GitHub (a vitrine do meu perfil) e também hospeda o **código-fonte do meu Portfólio Pessoal**.
-
-O site foi desenvolvido do zero focado em performance e em uma identidade visual premium, construído utilizando:
-- **HTML5 e CSS3 (Vanilla)** com variáveis customizadas para um tema Pastel/Azul e efeito Glassmorphism.
-- **Vanilla JavaScript** para interações e manipulação do DOM.
-- **GSAP & ScrollTrigger** para animações imersivas ao rolar a página.
-- **PDF.js** em conjunto com a API *IntersectionObserver (Lazy Loading)* para renderizar mais de 40 certificados com carregamento instantâneo e sem gargalos de memória.
-
-## 📫 Onde me encontrar
-
-<p align="left">
-  <a href="https://instagram.com/pefalne" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="https://youtube.com/@pefalne" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-  </a>
-  <a href="https://x.com/pefalne" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
-  </a>
-  <a href="https://www.tiktok.com/@opefalne" target="_blank">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
-  </a>
-</p>
