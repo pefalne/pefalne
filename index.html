@@ -2,103 +2,316 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pedro Alves | Análise e Desenvolvimento de Sistemas</title>
-
-  <meta name="description" content="Portfólio de Pedro Francisco Alves Neto - Desenvolvedor Full-Stack, Designer e Filmmaker de Caruaru, PE.">
-  <meta name="keywords" content="Pedro Alves, Desenvolvedor, Full-Stack, Designer, Fotógrafo, Caruaru, PE, CodeAlves, Pedro Alves Studio">
-  <meta name="author" content="Pedro Francisco Alves Neto">
-  <meta property="og:title" content="Pedro Alves | Desenvolvedor & Designer">
-  <meta property="og:description" content="Portfólio de Pedro Francisco Alves Neto - Desenvolvedor Full-Stack, Designer e Filmmaker.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.codealves.com.br/">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjE1IiBmaWxsPSIjM0I4MkY2Ii8+PHRleHQgeD0iNTAlIiB5PSI1NCUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI0NSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiPlBBPC90ZXh0Pjwvc3ZnPg==">
-
-      
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedro Alves · Desenvolvedor back-end e banco de dados</title>
+  <meta name="description" content="Pedro Alves (@pefalne), desenvolvedor back-end e de banco de dados em Caruaru, PE. Estuda ADS na UNINASSAU, é estagiário em advocacia previdenciária e fundou a ENTRECHO.">
+  <meta name="author" content="Pedro Alves">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f3f5f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1417" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://pefalne.vercel.app/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Pedro Alves">
+  <meta property="og:title" content="Pedro Alves · Desenvolvedor back-end e banco de dados">
+  <meta property="og:description" content="Back-end, banco de dados e tecnologia para a advocacia previdenciária. Caruaru, PE.">
+  <meta property="og:url" content="https://pefalne.vercel.app/">
+  <meta property="og:image" content="https://pefalne.vercel.app/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pedro Alves, desenvolvedor back-end e banco de dados">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
-  
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-
-  <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  </script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-  
-  <div class="noise-overlay"></div>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="header">
-    <div class="container nav-container">
-      <a href="index.html" class="logo">Pedro<span>Alves</span></a>
-      
-      <button class="menu-toggle" aria-label="Abrir Menu">☰</button>
-      
-      <nav class="nav-links">
-        <a href="index.html">Início</a>
-        <a href="sobre.html">Sobre Mim</a>
-        <a href="experiencia.html">Experiência</a>
-        <a href="formacao_projetos.html">Formação & Projetos</a>
-        <a href="certificados.html">Certificados</a>
-        <a href="contato.html" class="btn-primary" style="color:white; margin-left: 1rem;">Contato</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-current="page">Pedro Alves</a>
+      <nav class="site-nav" aria-label="Principal">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#experiencia">Experiência</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="certificados.html">Certificados</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="container hero">
-      <div class="hero-content">
-        <h2 class="hero-subtitle">Estudante de ADS & Desenvolvedor Full-Stack</h2>
-        <h1 class="hero-title">Portfólio<br><span class="outline">& Blog</span><br>Pessoal</h1>
-        
-        <p class="hero-text">
-          Bem-vindo ao meu espaço pessoal. Aqui compartilho meus projetos, conhecimentos e minha jornada na área de Análise e Desenvolvimento de Sistemas.
-        </p>
-        
-        <div class="hero-buttons">
-          <a href="formacao_projetos.html" class="btn-primary">Explorar Projetos</a>
-          <a href="sobre.html" class="btn-primary" style="background: transparent; color: var(--text-main) !important; border: 1px solid var(--text-main);">Minha História</a>
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <h1 id="titulo">Pedro Alves</h1>
+            <p class="hero-lead">Desenvolvedor back-end e de banco de dados. Estudo Análise e Desenvolvimento de Sistemas na UNINASSAU Caruaru e levo tecnologia para a advocacia previdenciária.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#projetos">Ver projetos</a>
+              <a class="btn btn-ghost" href="https://www.linkedin.com/in/pefalne/" target="_blank" rel="noopener noreferrer">Falar no LinkedIn</a>
+            </div>
+          </div>
+          <picture class="portrait">
+            <source type="image/webp" srcset="img/pedro-alves-440.webp 440w, img/pedro-alves-704.webp 704w" sizes="(max-width: 44rem) 13rem, 19rem">
+            <img src="img/pedro-alves-440.jpg" srcset="img/pedro-alves-440.jpg 440w, img/pedro-alves-704.jpg 704w" sizes="(max-width: 44rem) 13rem, 19rem" width="440" height="550" alt="Retrato de Pedro Alves, de óculos, camisa branca, gravata azul e paletó escuro" fetchpriority="high">
+          </picture>
         </div>
+
+        <dl class="facts">
+          <div><dt>Foco</dt><dd>Back-end e banco de dados</dd></div>
+          <div><dt>Formação</dt><dd>ADS na UNINASSAU, conclusão prevista em 2027</dd></div>
+          <div><dt>Hoje</dt><dd>Estágio em advocacia previdenciária e ENTRECHO</dd></div>
+          <div><dt>Base</dt><dd>Caruaru, Pernambuco</dd></div>
+        </dl>
       </div>
-      
-      <div class="hero-image">
-        <div class="img-wrapper">
-          <img src="minha_foto.jpg" alt="Pedro Alves">
+    </section>
+
+    <section class="section" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="sobre-titulo">Sobre</h2>
+        </div>
+        <div class="prose">
+          <p>Comecei no suporte de TI, passei pela sala de aula e cheguei ao desenvolvimento. Hoje trabalho principalmente com <strong>back-end e banco de dados</strong>: modelo as tabelas, escrevo a API e os testes e coloco o sistema no ar.</p>
+          <p>Sou estagiário em um escritório de <strong>advocacia previdenciária</strong>. Lá desenvolvi o sistema interno de gestão, com Node.js e PostgreSQL, e cuido do site, das automações e da análise de casos do INSS.</p>
+          <p>Também fundei a <a class="link" href="https://www.entrecho.com.br" target="_blank" rel="noopener noreferrer">ENTRECHO</a> (antiga CodeAlves), agência que faz sites, sistemas, chatbots com IA e identidade visual. Trabalho com foto, vídeo e design desde 2018, e isso ajuda quando o assunto é interface.</p>
+          <p>No dia a dia uso <strong>IA generativa</strong> como ferramenta de trabalho: agentes de código como Claude Code e Codex, com skills e subagentes que eu mesmo configuro, e LLMs integrados por API em chatbots e sistemas.</p>
         </div>
       </div>
     </section>
 
-        <section class="container section">
-      <div class="glass-card gsap-fade-up">
-        <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Além do código.</h2>
-        <p style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 1rem;">
-          Minha abordagem ao desenvolvimento é holística. Comecei no setor audiovisual (fotografia, direção de arte e edição) e hoje curso ADS na UNINASSAU, construindo sistemas Full-Stack que unem estética, conversão e infraestrutura robusta.
-        </p>
-        <p style="font-size: 1.2rem; color: var(--text-muted);">
-          Através da CodeAlves, ajudo marcas a se posicionarem com sofisticação na internet.
-        </p>
+    <section class="section" id="projetos" aria-labelledby="projetos-titulo">
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="projetos-titulo">Projetos</h2>
+          <p>Da faculdade, do estágio e da agência. Os que têm código público levam o link do repositório.</p>
+        </div>
+        <ul class="rows">
+          <li class="project">
+            <div>
+              <h3>Trilha+</h3>
+              <p>Plataforma de estudos com trilhas, simulados e assistente com IA, feita em equipe na faculdade. Fiz o back-end e o banco: 14 tabelas e 93 testes automatizados.</p>
+              <a class="link repo" href="https://github.com/pefalne/trilha-mais" target="_blank" rel="noopener noreferrer">Repositório no GitHub</a>
+            </div>
+            <dl class="meta">
+              <dt>Stack</dt><dd>Java 21, Spring Boot, PostgreSQL (Neon), Render, Vercel</dd>
+            </dl>
+          </li>
+          <li class="project">
+            <div>
+              <h3>Sistema jurídico interno</h3>
+              <p>Gestão de um escritório de advocacia previdenciária: clientes, processos, agenda, intimações e contratos assinados no tablet. Mais de 900 processos importados e mais de 390 testes automatizados.</p>
+            </div>
+            <dl class="meta">
+              <dt>Stack</dt><dd>Node.js, PostgreSQL</dd>
+              <dt>Código</dt><dd>Privado</dd>
+            </dl>
+          </li>
+          <li class="project">
+            <div>
+              <h3>Chatbots com IA</h3>
+              <p>Robôs de atendimento e prospecção no WhatsApp, com IA e planilhas de leads.</p>
+            </div>
+            <dl class="meta">
+              <dt>Stack</dt><dd>Node.js, Baileys, Groq e OpenAI, Supabase, Docker</dd>
+            </dl>
+          </li>
+          <li class="project">
+            <div>
+              <h3>Receita Fácil</h3>
+              <p>App mobile para descobrir e salvar receitas, feito em equipe no 3º período de ADS.</p>
+              <a class="link repo" href="https://github.com/pefalne/receita-facil" target="_blank" rel="noopener noreferrer">Repositório no GitHub</a>
+            </div>
+            <dl class="meta">
+              <dt>Stack</dt><dd>React Native, API, banco relacional</dd>
+            </dl>
+          </li>
+          <li class="project">
+            <div>
+              <h3>Cuida Pet</h3>
+              <p>App mobile e site para cuidados com pets, com protótipo no Figma, feito em equipe no 2º período de ADS.</p>
+              <a class="link repo" href="https://github.com/pefalne/cuida-pet" target="_blank" rel="noopener noreferrer">Repositório no GitHub</a>
+            </div>
+            <dl class="meta">
+              <dt>Stack</dt><dd>React Native, Figma</dd>
+            </dl>
+          </li>
+          <li class="project">
+            <div>
+              <h3>Torre Amaldiçoada</h3>
+              <p>Jogo feito pela equipe Último Portal na Caruaru Game Jam 2026.</p>
+            </div>
+            <dl class="meta">
+              <dt>Evento</dt><dd>Caruaru Game Jam 2026</dd>
+            </dl>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="experiencia" aria-labelledby="experiencia-titulo">
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="experiencia-titulo">Experiência</h2>
+          <p>Do suporte N1 ao desenvolvimento, passando pela sala de aula e pelo atendimento ao público.</p>
+        </div>
+        <ol class="rows">
+          <li class="job">
+            <p class="when">2026 – hoje</p>
+            <div>
+              <h3>Estagiário</h3>
+              <p class="org">Escritório de advocacia previdenciária</p>
+              <p>Desenvolvi o sistema interno de gestão (Node.js e PostgreSQL). Cuido do site, das automações e da análise de casos do INSS.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="when">Atual</p>
+            <div>
+              <h3>Fundador</h3>
+              <p class="org"><a class="link" href="https://www.entrecho.com.br" target="_blank" rel="noopener noreferrer">ENTRECHO</a>, antiga CodeAlves</p>
+              <p>Agência de Caruaru que faz sites, sistemas, chatbots com IA e identidade visual.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="when">jul – nov 2024</p>
+            <div>
+              <h3>Auxiliar de TI</h3>
+              <p class="org">Grupo Virtron</p>
+              <p>Entrei como auxiliar administrativo no pós-venda e passei para a TI. Cuidei de redes e computadores e dei suporte aos usuários nos sistemas Ploomes, TOTVS e Blip.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="when">jul – out 2023</p>
+            <div>
+              <h3>Técnico de suporte N1</h3>
+              <p class="org">InforNetwork</p>
+              <p>Chamados de helpdesk por telefone, e-mail, WhatsApp e chat, com acesso remoto e atendimento em campo. Diagnóstico e manutenção de hardware e software.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="when">fev – mai 2023</p>
+            <div>
+              <h3>Professor de tecnologia</h3>
+              <p class="org">IFP Caruaru</p>
+              <p>Aulas e palestras de tecnologia e gestão para mais de 250 alunos. Também cuidei dos computadores e da rede da sede.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="when">mar 2021 – dez 2022</p>
+            <div>
+              <h3>Auxiliar administrativo</h3>
+              <p class="org">Agência do Trabalho de Caruaru (SINE)</p>
+              <p>Atendimento ao público, cadastro e encaminhamento de candidatos a vagas e suporte de TI interno.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="when">2020 – 2021</p>
+            <div>
+              <h3>Sócio e gestor de mídias</h3>
+              <p class="org">Caruaru Açaíteria</p>
+              <p>Redes sociais, design e fotos, além de pedidos, estoque e entregas.</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="when">Desde 2018</p>
+            <div>
+              <h3>Fotógrafo, videomaker e designer</h3>
+              <p class="org">Pedro Alves Studio</p>
+              <p>Fotos e vídeos de eventos e ensaios, edição e design gráfico para marcas. Em 2021, fotografei como voluntário as ações do Circo Social de Caruaru.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="formacao" aria-labelledby="formacao-titulo">
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="formacao-titulo">Formação</h2>
+        </div>
+        <div>
+          <div class="edu">
+            <h3>Análise e Desenvolvimento de Sistemas</h3>
+            <p class="when">UNINASSAU Caruaru, presencial. Conclusão prevista em 2027.</p>
+            <p>Já cursei Banco de Dados, Projeto de Banco de Dados, Back-end Frameworks, Redes de Computadores e Desenvolvimento para Dispositivos Móveis. Participo da Liga Acadêmica de ADS.</p>
+          </div>
+          <div class="edu">
+            <h3>Cursos livres</h3>
+            <p class="when">39 certificados, de 2022 a 2026</p>
+            <p>Banco de dados, programação, redes, inteligência artificial e gestão, por instituições como FGV, Fundação Bradesco, IFSul, Cisco e ENAP. <a class="link" href="certificados.html">Ver todos os certificados</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tecnologias" aria-labelledby="tecnologias-titulo">
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="tecnologias-titulo">Tecnologias</h2>
+          <p>O que uso nos projetos acima, do banco ao deploy.</p>
+        </div>
+        <div class="stack">
+          <div>
+            <h3>Back-end e dados</h3>
+            <ul class="chips">
+              <li>Java 21</li><li>Spring Boot</li><li>Node.js</li><li>Python</li><li>PostgreSQL</li><li>MySQL</li><li>Supabase</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Front-end e mobile</h3>
+            <ul class="chips">
+              <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>React Native</li><li>Tailwind CSS</li><li>Figma</li>
+            </ul>
+          </div>
+          <div>
+            <h3>IA generativa e LLMs</h3>
+            <ul class="chips">
+              <li>Claude Code</li><li>OpenAI Codex</li><li>Skills e subagentes próprios</li><li>ChatGPT</li><li>Gemini</li><li>Copilot e Copilot Studio</li><li>APIs de LLM: OpenAI, Groq, Gemini</li><li>Engenharia de prompt</li><li>Chatbots com IA</li><li>Ética e regulação de IA</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Infra e ferramentas</h3>
+            <ul class="chips">
+              <li>Docker</li><li>Git</li><li>GitHub Actions</li><li>Vercel</li><li>Render</li><li>Cloudflare</li><li>Linux</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato" aria-labelledby="contato-titulo">
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="contato-titulo">Contato</h2>
+        </div>
+        <div>
+          <p class="prose">O caminho mais rápido é uma mensagem no LinkedIn. Para projetos de site, sistema ou identidade visual, fale com a ENTRECHO.</p>
+          <ul class="contacts">
+            <li><a class="contact" href="https://www.linkedin.com/in/pefalne/" target="_blank" rel="noopener noreferrer"><strong>LinkedIn</strong><span>in/pefalne</span></a></li>
+            <li><a class="contact" href="https://github.com/pefalne" target="_blank" rel="noopener noreferrer"><strong>GitHub</strong><span>github.com/pefalne</span></a></li>
+            <li><a class="contact" href="https://www.instagram.com/pefalne/" target="_blank" rel="noopener noreferrer"><strong>Instagram</strong><span>@pefalne</span></a></li>
+            <li><a class="contact" href="https://www.entrecho.com.br" target="_blank" rel="noopener noreferrer"><strong>ENTRECHO</strong><span>entrecho.com.br</span></a></li>
+          </ul>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer id="footer" class="footer">
-    <div class="container">
-      <h2>Vamos trabalhar juntos?</h2>
-      <p style="font-size: 1.2rem; color: var(--text-main); margin-bottom: 2rem;">
-        Entre em contato: <a href="mailto:pedroalves.studio@gmail.com" style="color: var(--accent-color); font-weight: 600;">pedroalves.studio@gmail.com</a>
-      </p>
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/pefalne/" class="social-link" target="_blank">LinkedIn</a>
-        <a href="https://github.com/pefalne" class="social-link" target="_blank">GitHub</a>
-        <a href="https://www.instagram.com/pefalne/" class="social-link" target="_blank">Instagram</a>
-        <a href="https://www.behance.net/pefalne" class="social-link" target="_blank">Behance</a>
-        <a href="https://www.youtube.com/@pefalne" class="social-link" target="_blank">YouTube</a>
-      </div>
-      <p style="font-size: 0.9rem; color: var(--text-muted);">&copy; <script>document.write(new Date().getFullYear())</script> Pedro Alves. Estudante de Análise e Desenvolvimento de Sistemas.</p>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Pedro Alves. Caruaru, PE.</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/pefalne/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/pefalne" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.instagram.com/pefalne/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
     </div>
   </footer>
-
-  <script src="js/script.js"></script>
 </body>
 </html>
