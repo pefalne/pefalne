@@ -2,7 +2,7 @@
 
 # Pedro Alves · @pefalne
 
-**Desenvolvedor back-end e banco de dados · Estudante de ADS na UNINASSAU Caruaru · Tecnologia + Direito**
+**Desenvolvedor full stack · Gestão de projetos · Estudante de ADS na UNINASSAU Caruaru · Tecnologia + Direito**
 
 Caruaru, PE
 
@@ -15,7 +15,7 @@ Caruaru, PE
 
 ## Sobre mim
 
-Comecei no suporte de TI e fui para o desenvolvimento. Hoje trabalho mais com **back-end e banco de dados**.
+Comecei no suporte de TI e fui para o desenvolvimento. Hoje sou **desenvolvedor full stack** e cuido da **gestão dos projetos**: entendo o problema, organizo o caminho e entrego a solução no ar, do banco de dados à tela. No fim, eu resolvo problemas.
 
 - 🎓 Estudo **Análise e Desenvolvimento de Sistemas** na UNINASSAU Caruaru (conclusão prevista em 2027).
 - ⚖️ Sou estagiário em um escritório de **advocacia previdenciária**. Lá eu desenvolvi o sistema interno de gestão (Node.js + PostgreSQL) e cuido do site, das automações e da análise de casos do INSS.
@@ -26,7 +26,7 @@ Comecei no suporte de TI e fui para o desenvolvimento. Hoje trabalho mais com **
 
 ## Tecnologias
 
-**Back-end e dados**
+**Back-end e banco de dados**
 <p>
   <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
@@ -56,9 +56,15 @@ Comecei no suporte de TI e fui para o desenvolvimento. Hoje trabalho mais com **
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="Copilot" />
   <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white" alt="Groq" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Modelos open source" />
 </p>
 
-Uso IA no dia a dia de desenvolvimento: agentes de código (Claude Code e Codex), skills e subagentes próprios, integração de LLMs por API (OpenAI, Groq, Gemini), engenharia de prompt e chatbots com IA. Também estudo ética e regulação de IA.
+Uso IA no dia a dia de desenvolvimento: agentes de código (Claude Code, Codex e Antigravity), skills e subagentes próprios, integração de LLMs por API (OpenAI, Gemini, Groq e modelos open source), engenharia de prompt, chatbots com IA e geração de imagens e vídeos com IA. Também estudo ética e regulação de IA.
+
+**Gestão de projetos**
+
+Levantamento de requisitos · Scrum e Kanban · planejamento e prazos · documentação · testes e qualidade · atendimento ao cliente
 
 **Infra e ferramentas**
 <p>
