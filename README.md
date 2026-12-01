@@ -4,6 +4,8 @@
 
 **Desenvolvedor full stack · Gestão de projetos · Estudante de ADS na UNINASSAU Caruaru**
 
+Construo sistemas do banco à tela, publico bibliotecas open source para problemas brasileiros e contribuo em projetos de outras pessoas.
+
 Caruaru, PE
 
 <a href="https://pefalne.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfólio-3B82F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
@@ -99,6 +101,15 @@ Bibliotecas pequenas, sem dependências e com testes, para problemas comuns em s
 | [**validadores-br**](https://github.com/pefalne/validadores-br) | CPF, CNPJ (inclusive o alfanumérico de 2026), CEP e telefone |
 
 O que estou construindo e estudando fica no quadro [Estudos e open source](https://github.com/users/pefalne/projects/2).
+
+## Contribuições open source
+
+Correções e melhorias em projetos de outras pessoas, sempre com a mudança conferida no código antes de enviar.
+
+| Projeto | Contribuição |
+|---|---|
+| [corvus](https://github.com/corvus-gateway/corvus) (gateway de API) | [Documentação dos padrões de alerta em inglês e coreano](https://github.com/corvus-gateway/corvus/pull/417) e [testes da validação de IP/CIDR](https://github.com/corvus-gateway/corvus/pull/422) |
+| [opensource-br](https://github.com/backend-br/opensource-br) | [Inclusão do pix-br](https://github.com/backend-br/opensource-br/pull/171) na lista de open source brasileiro |
 
 ## Estatísticas
 
