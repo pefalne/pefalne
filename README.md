@@ -126,6 +126,7 @@ Correções e melhorias em projetos de outras pessoas, sempre com a mudança con
 | [opensource-br](https://github.com/backend-br/opensource-br) | [Inclusão do pix-br](https://github.com/backend-br/opensource-br/pull/171) na lista de open source brasileiro |
 | [WordPress Playground](https://github.com/WordPress/wordpress-playground) | [Documentação em português do Brasil](https://github.com/WordPress/wordpress-playground/pull/4817) (aprovado) |
 | [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) | Tradutor oficial do pt-BR: [268 frases da versão 3.14](https://github.com/sqlitebrowser/sqlitebrowser/pull/4275) (em revisão) |
+| [tldr-pages](https://github.com/tldr-pages/tldr) | [Tradução pt-BR das páginas do `pg_dump` e do `psql`](https://github.com/tldr-pages/tldr/pull/25727) (aprovada por dois mantenedores) |
 
 ## Estatísticas
 
