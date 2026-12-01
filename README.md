@@ -88,6 +88,18 @@ Levantamento de requisitos · Scrum e Kanban · planejamento e prazos · documen
 | **Chatbots com IA** | Robôs de atendimento e prospecção no WhatsApp, com IA e planilhas de leads. | Node.js, Baileys, Groq/OpenAI, Supabase, Docker |
 | **Torre Amaldiçoada** | Jogo feito pela equipe Último Portal na Caruaru Game Jam 2026. | Game jam |
 
+## Pacotes open source
+
+Bibliotecas pequenas, sem dependências e com testes, para problemas comuns em sistemas brasileiros. Publicadas no GitHub Packages.
+
+| Pacote | O que faz |
+|---|---|
+| [**pix-br**](https://github.com/pefalne/pix-br) | Gera e lê o Pix copia e cola (BR Code), conferido com o exemplo oficial do Banco Central |
+| [**feriados-br**](https://github.com/pefalne/feriados-br) | Feriados nacionais, pontos facultativos e cálculo de dias úteis |
+| [**validadores-br**](https://github.com/pefalne/validadores-br) | CPF, CNPJ (inclusive o alfanumérico de 2026), CEP e telefone |
+
+O que estou construindo e estudando fica no quadro [Estudos e open source](https://github.com/users/pefalne/projects/2).
+
 ## Estatísticas
 
 <p align="center">
