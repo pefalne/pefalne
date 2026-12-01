@@ -98,15 +98,19 @@ Bibliotecas pequenas, sem dependências e com testes, para problemas comuns em s
 |---|---|
 | [**pix-br**](https://github.com/pefalne/pix-br) | Gera, lê e inspeciona o Pix copia e cola (BR Code): explica cada campo e aponta por que o banco recusa. Conferido com o exemplo oficial do Banco Central |
 | [**feriados-br**](https://github.com/pefalne/feriados-br) | Feriados nacionais, pontos facultativos e cálculo de dias úteis |
-| [**validadores-br**](https://github.com/pefalne/validadores-br) | CPF, CNPJ (inclusive o alfanumérico de 2026), CEP, telefone, PIS/NIS, placa (antiga e Mercosul) e chave de acesso da NF-e |
+| [**validadores-br**](https://github.com/pefalne/validadores-br) | CPF, CNPJ (inclusive o alfanumérico de 2026), CEP, telefone, PIS/NIS, título de eleitor, RENAVAM, placa (antiga e Mercosul) e chave de acesso da NF-e |
 | [**extenso-br**](https://github.com/pefalne/extenso-br) | Números e valores em reais por extenso, para recibos e contratos |
+| [**mapa-br-svg**](https://github.com/pefalne/mapa-br-svg) | Mapa do Brasil por estado em SVG para dashboards, com a malha oficial do IBGE e sem chave de API |
 
 ## Projetos no ar
 
 | Projeto | O que é |
 |---|---|
-| [**Saldo Livre**](https://pefalne.github.io/saldo-livre/) ([código](https://github.com/pefalne/saldo-livre)) | Quanto ainda dá para gastar no mês. Roda no navegador e guarda os dados só no aparelho |
-| [**mcp-pncp-licitacoes**](https://github.com/pefalne/mcp-pncp-licitacoes) | Servidor MCP para agentes de IA (Claude, Cursor) buscarem licitações públicas no PNCP, sem dependências |
+| [**Saldo Livre**](https://pefalne.github.io/saldo-livre/) ([código](https://github.com/pefalne/saldo-livre)) | Quanto ainda dá para gastar no mês, com contas a pagar e metas. Roda no navegador e guarda os dados só no aparelho |
+| [**nfe-xml-diff**](https://pefalne.github.io/nfe-xml-diff/) ([código](https://github.com/pefalne/nfe-xml-diff)) | Lê e compara XML de NF-e/NFC-e no navegador, sem enviar a nota para ninguém |
+| [**Chegô**](https://github.com/pefalne/chego-delivery) | App de delivery de comida (React + TypeScript): cardápio, sacola, cupom, Pix copia e cola e acompanhamento do pedido |
+| [**Balcão**](https://github.com/pefalne/balcao-pdv) | PDV em Python (FastAPI) para loja pequena: código de barras, estoque, troco, Pix e fechamento do caixa |
+| [**mcp-pncp-licitacoes**](https://github.com/pefalne/mcp-pncp-licitacoes) | Servidor MCP para agentes de IA (Claude, Cursor) buscarem licitações públicas no PNCP, sem dependências. Listado no [Glama](https://glama.ai/mcp/servers/pefalne/mcp-pncp-licitacoes) |
 
 O que estou construindo e estudando fica no quadro [Estudos e open source](https://github.com/users/pefalne/projects/2).
 
@@ -118,6 +122,8 @@ Correções e melhorias em projetos de outras pessoas, sempre com a mudança con
 |---|---|
 | [corvus](https://github.com/corvus-gateway/corvus) (gateway de API) | [Documentação dos padrões de alerta em inglês e coreano](https://github.com/corvus-gateway/corvus/pull/417) e [testes da validação de IP/CIDR](https://github.com/corvus-gateway/corvus/pull/422) |
 | [opensource-br](https://github.com/backend-br/opensource-br) | [Inclusão do pix-br](https://github.com/backend-br/opensource-br/pull/171) na lista de open source brasileiro |
+| [WordPress Playground](https://github.com/WordPress/wordpress-playground) | [Documentação em português do Brasil](https://github.com/WordPress/wordpress-playground/pull/4817) (aprovado) |
+| [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) | Tradutor oficial do pt-BR: [268 frases da versão 3.14](https://github.com/sqlitebrowser/sqlitebrowser/pull/4275) (em revisão) |
 
 ## Estatísticas
 
