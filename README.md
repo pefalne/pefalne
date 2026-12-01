@@ -98,7 +98,14 @@ Bibliotecas pequenas, sem dependências e com testes, para problemas comuns em s
 |---|---|
 | [**pix-br**](https://github.com/pefalne/pix-br) | Gera e lê o Pix copia e cola (BR Code), conferido com o exemplo oficial do Banco Central |
 | [**feriados-br**](https://github.com/pefalne/feriados-br) | Feriados nacionais, pontos facultativos e cálculo de dias úteis |
-| [**validadores-br**](https://github.com/pefalne/validadores-br) | CPF, CNPJ (inclusive o alfanumérico de 2026), CEP e telefone |
+| [**validadores-br**](https://github.com/pefalne/validadores-br) | CPF, CNPJ (inclusive o alfanumérico de 2026), CEP, telefone, PIS/NIS, placa (antiga e Mercosul) e chave de acesso da NF-e |
+| [**extenso-br**](https://github.com/pefalne/extenso-br) | Números e valores em reais por extenso, para recibos e contratos |
+
+## Projetos no ar
+
+| Projeto | O que é |
+|---|---|
+| [**Saldo Livre**](https://pefalne.github.io/saldo-livre/) ([código](https://github.com/pefalne/saldo-livre)) | Quanto ainda dá para gastar no mês. Roda no navegador e guarda os dados só no aparelho |
 
 O que estou construindo e estudando fica no quadro [Estudos e open source](https://github.com/users/pefalne/projects/2).
 
