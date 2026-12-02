@@ -109,7 +109,10 @@ Bibliotecas pequenas, sem dependências e com testes, para problemas comuns em s
 | [**Saldo Livre**](https://pefalne.github.io/saldo-livre/) ([código](https://github.com/pefalne/saldo-livre)) | Quanto ainda dá para gastar no mês, com contas a pagar e metas. Roda no navegador e guarda os dados só no aparelho |
 | [**nfe-xml-diff**](https://pefalne.github.io/nfe-xml-diff/) ([código](https://github.com/pefalne/nfe-xml-diff)) | Lê e compara XML de NF-e/NFC-e no navegador, sem enviar a nota para ninguém |
 | [**Chegô**](https://chego-delivery-sigma.vercel.app) ([código](https://github.com/pefalne/chego-delivery)) | App de delivery de comida (React + TypeScript): cardápio, sacola, cupom, Pix copia e cola e acompanhamento do pedido |
-| [**Balcão**](https://github.com/pefalne/balcao-pdv) | PDV em Python (FastAPI) para loja pequena: código de barras, estoque, troco, Pix e fechamento do caixa |
+| [**Balcão**](https://balcao-pdv-gilt.vercel.app) ([código](https://github.com/pefalne/balcao-pdv)) | PDV em Python (FastAPI + PostgreSQL) para loja pequena: código de barras, estoque, troco, Pix e fechamento do caixa |
+| [**Mural de Ideias**](https://muraldeideias.vercel.app) ([código](https://github.com/pefalne/mural-de-ideias)) | Mural público de sugestões com votos, comentários e moderação. API em PHP 8.4 (Slim) e tela em Vue 3 + TypeScript |
+| [**Encurta**](https://encurta-painel-pefalne.vercel.app) ([código](https://github.com/pefalne/encurta-br)) | Encurtador de links com estatísticas: painel em Django e redirecionador em Go, dividindo o mesmo PostgreSQL |
+| [**Baixa Mídia**](https://baixa-midia.onrender.com) ([código](https://github.com/pefalne/baixa-midia)) | Baixa vídeo e áudio de conteúdo próprio ou livre, com fila de tarefas. Rust (Axum) + yt-dlp + ffmpeg, em Docker |
 | [**mcp-pncp-licitacoes**](https://github.com/pefalne/mcp-pncp-licitacoes) | Servidor MCP para agentes de IA (Claude, Cursor) buscarem licitações públicas no PNCP, sem dependências. Listado no [Glama](https://glama.ai/mcp/servers/pefalne/mcp-pncp-licitacoes) |
 | [**diario-watch-action**](https://github.com/pefalne/diario-watch-action) | GitHub Action que avisa quando uma palavra-chave aparece nos diários oficiais de municípios, pela API do Querido Diário |
 | [**Mais Fácil para Portais Públicos**](https://github.com/pefalne/portais-mais-facil) | Extensão de navegador que formata e confere CPF, CNPJ e CEP nos portais públicos e oferece leitura confortável. Projeto independente |
@@ -124,9 +127,9 @@ Correções e melhorias em projetos de outras pessoas, sempre com a mudança con
 |---|---|
 | [corvus](https://github.com/corvus-gateway/corvus) (gateway de API) | [Documentação dos padrões de alerta em inglês e coreano](https://github.com/corvus-gateway/corvus/pull/417) e [testes da validação de IP/CIDR](https://github.com/corvus-gateway/corvus/pull/422) |
 | [opensource-br](https://github.com/backend-br/opensource-br) | [Inclusão do pix-br](https://github.com/backend-br/opensource-br/pull/171) na lista de open source brasileiro |
-| [WordPress Playground](https://github.com/WordPress/wordpress-playground) | [Documentação em português do Brasil](https://github.com/WordPress/wordpress-playground/pull/4817) (aprovado) |
+| [WordPress Playground](https://github.com/WordPress/wordpress-playground) | [Documentação em português do Brasil](https://github.com/WordPress/wordpress-playground/pull/4817) (aceita) |
 | [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) | Tradutor oficial do pt-BR: [268 frases da versão 3.14](https://github.com/sqlitebrowser/sqlitebrowser/pull/4275) (em revisão) |
-| [tldr-pages](https://github.com/tldr-pages/tldr) | [Tradução pt-BR das páginas do `pg_dump` e do `psql`](https://github.com/tldr-pages/tldr/pull/25727) (aprovada por dois mantenedores) |
+| [tldr-pages](https://github.com/tldr-pages/tldr) | [Tradução pt-BR das páginas do `pg_dump` e do `psql`](https://github.com/tldr-pages/tldr/pull/25727) (aceita) |
 
 ## Estatísticas
 
