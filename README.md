@@ -100,12 +100,14 @@ Bibliotecas pequenas, sem dependências e com testes, para problemas comuns em s
 | [**feriados-br**](https://github.com/pefalne/feriados-br) | Feriados nacionais, pontos facultativos e cálculo de dias úteis |
 | [**validadores-br**](https://github.com/pefalne/validadores-br) | CPF, CNPJ (inclusive o alfanumérico de 2026), CEP, telefone, PIS/NIS, título de eleitor, RENAVAM, placa (antiga e Mercosul) e chave de acesso da NF-e |
 | [**extenso-br**](https://github.com/pefalne/extenso-br) | Números e valores em reais por extenso, para recibos e contratos |
+| [**boleto-br**](https://github.com/pefalne/boleto-br) | Valida e lê boleto (linha digitável e código de barras, bancário e arrecadação): valor, banco, segmento e vencimento já com a virada do fator em 2025 |
 | [**mapa-br-svg**](https://github.com/pefalne/mapa-br-svg) | Mapa do Brasil por estado em SVG para dashboards, com a malha oficial do IBGE e sem chave de API |
 
 ## Projetos no ar
 
 | Projeto | O que é |
 |---|---|
+| [**CNPJ alfanumérico**](https://cnpj-alfanumerico-tau.vercel.app) ([código](https://github.com/pefalne/cnpj-alfanumerico)) | Valida o CNPJ novo com letras, mostra a conta do dígito passo a passo, gera CNPJ de teste e lista onde os sistemas quebram |
 | [**Saldo Livre**](https://pefalne.github.io/saldo-livre/) ([código](https://github.com/pefalne/saldo-livre)) | Quanto ainda dá para gastar no mês, com contas a pagar e metas. Roda no navegador e guarda os dados só no aparelho |
 | [**nfe-xml-diff**](https://pefalne.github.io/nfe-xml-diff/) ([código](https://github.com/pefalne/nfe-xml-diff)) | Lê e compara XML de NF-e/NFC-e no navegador, sem enviar a nota para ninguém |
 | [**Chegô**](https://chego-delivery-sigma.vercel.app) ([código](https://github.com/pefalne/chego-delivery)) | App de delivery de comida (React + TypeScript): cardápio, sacola, cupom, Pix copia e cola e acompanhamento do pedido |
