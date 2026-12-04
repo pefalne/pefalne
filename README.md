@@ -115,6 +115,7 @@ Bibliotecas pequenas, sem dependências e com testes, para problemas comuns em s
 | [**Baixa Mídia**](https://baixa-midia.onrender.com) ([código](https://github.com/pefalne/baixa-midia)) | Baixa vídeo e áudio de conteúdo próprio ou livre, com fila de tarefas. Rust (Axum) + yt-dlp + ffmpeg, em Docker |
 | [**mcp-pncp-licitacoes**](https://github.com/pefalne/mcp-pncp-licitacoes) | Servidor MCP para agentes de IA (Claude, Cursor) buscarem licitações públicas no PNCP, sem dependências. Listado no [Glama](https://glama.ai/mcp/servers/pefalne/mcp-pncp-licitacoes) |
 | [**diario-watch-action**](https://github.com/pefalne/diario-watch-action) | GitHub Action que avisa quando uma palavra-chave aparece nos diários oficiais de municípios, pela API do Querido Diário |
+| [**controle-xbox360-mac**](https://github.com/pefalne/controle-xbox360-mac) | Controle de Xbox 360 com fio no Mac (macOS 12, sem kext) jogando no PC pela rede. Driver em C com IOKit no Mac e controle virtual no Windows (Python + ViGEmBus) |
 | [**Mais Fácil para Portais Públicos**](https://github.com/pefalne/portais-mais-facil) | Extensão de navegador que formata e confere CPF, CNPJ e CEP nos portais públicos e oferece leitura confortável. Projeto independente |
 
 O que estou construindo e estudando fica no quadro [Estudos e open source](https://github.com/users/pefalne/projects/2).
@@ -130,6 +131,7 @@ Correções e melhorias em projetos de outras pessoas, sempre com a mudança con
 | [WordPress Playground](https://github.com/WordPress/wordpress-playground) | [Documentação em português do Brasil](https://github.com/WordPress/wordpress-playground/pull/4817) (aceita) |
 | [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) | Tradutor oficial do pt-BR: [268 frases da versão 3.14](https://github.com/sqlitebrowser/sqlitebrowser/pull/4275) (em revisão) |
 | [tldr-pages](https://github.com/tldr-pages/tldr) | [Tradução pt-BR das páginas do `pg_dump` e do `psql`](https://github.com/tldr-pages/tldr/pull/25727) (aceita) |
+| [Kubernetes](https://github.com/kubernetes/website) | [Tradução pt-BR da página de administração de cluster](https://github.com/kubernetes/website/pull/59964) (em revisão) |
 
 ## Estatísticas
 
